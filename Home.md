@@ -1,2 +1,1 @@
 # Welcome to the MixTape wiki!
-Record the records you want to listen to, like, rate, add tags and personal notes and write reviews along the way. According to your taste, MixTape will recommend suitable music playlist for you.
