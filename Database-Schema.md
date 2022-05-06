@@ -48,9 +48,12 @@
 | ratings      | integer   | not null              |
 | songId       | integer   | not null, foreign key |
 | content      | text      | not null              |
-| userId       | date      | not null, foreign key |
+| userId       | integer   | not null, foreign key |
 | date_created | date      | not null              |
 | date_edited  | date      | not null              |
+
+* `songId` references `Songs` table
+* `userId` references `Users` table
 
 [MixTape DB Schema](https://drawsql.app/a-a2-22-mixtape-/diagrams/mixtape-feature-list)
 
