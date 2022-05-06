@@ -39,5 +39,17 @@
 
 * foreign key
 
+## Ratings
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| id           | integer   | not null, primary key |
+| ratings      | integer   | not null              |
+| songId       | integer   | not null, foreign key |
+| content      | text      | not null              |
+| userId       | date      | not null, foreign key |
+| date_created | date      | not null              |
+| date_edited  | date      | not null              |
+
 [MixTape DB Schema](https://drawsql.app/a-a2-22-mixtape-/diagrams/mixtape-feature-list)
 
