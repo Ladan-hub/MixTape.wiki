@@ -9,19 +9,19 @@
 * Artists -> (/artists/:id)
 * Playlist -> (/playlist/:id)
 
-## Song's Detail Page
+## Song's Detail Page /songs/:id
 
 1. Image + information about the song + rating score *
 2. "listened" "interest" button + rating stars *
 3. Write your review -> for personal review, we can do button with "edit" and "delete" functions. *
 4. Display all reviews *
 
-## User Page
-Display the table with the song's name, artists name, album name, score, tags
+## User Page /users/:id
+Display the table with the song's name, artists name, album name, score, tags *?
 
-## Artists name
+## BOUNS: Artists name /artists/:id
 Display the table with the song's name, rating, and listen count
 
-## Playlist 
+## BOUNS: Playlist /playlist/:id
 Display the playlist's name, the song's name, rating, and listen count
 
