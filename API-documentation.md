@@ -7,5 +7,6 @@ A logged-in user may delete one of their own reviews, removing it from the list 
 
 
 ## Delete songs from a playlist
-A logged-in user may delete one of their own songs in playlist, removing it from the list of visible reviews without causing a refresh/redirect.
+A logged-in user may delete one of their own songs in a playlist, removing it from the list of visible reviews without causing a refresh/redirect.
+
  `/playlists /:id`
