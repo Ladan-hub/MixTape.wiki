@@ -14,7 +14,7 @@ MixTape lets you find the songs you want to listen to. You can like, rate, add t
 * Users can see the display of the picture of each song, the name of each song, and the song's artist. 
 * Users can click the song picture or the song name and be directed to the song detail page.
 
-## 3. Search bar 
+## 3. Search bar (Bouns)
 * Users can search by song name, artist name, or playlist. 
 * Searching by song name will direct users to the song detail page. 
 * Searching by artist name will direct users to the artist page. 
@@ -25,13 +25,18 @@ MixTape lets you find the songs you want to listen to. You can like, rate, add t
 
 ## 5. Listened to and interested in buttons 
 * On the song page, logged in users can click on the listened to and interested in buttons.
+* These tags will be our default playlists.
 
 ## 6. Reviews and ratings 
 * Users can see the average rating score for each song.
 * Logged in users can rate the song from 1 to 5 stars. 
-* Logged in users can write their reviews and post them in the song's detail page.
+* Logged in users can write their reviews and post them on the song's detail page.
 * logged in users can edit and delete their reviews. 
 
-## 7. Tags(bonus) 
+## 7. Playlists
+* Logged in user can see all songs with "listened" and "interest" tags.
+* Logged in user can create their own playlists.
+
+## 8. Tags (Bonus) 
 * Logged in users can add tags to the music they are interested in (e.g. study, jogging, hiking, sleeping). 
 
