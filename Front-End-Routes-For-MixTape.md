@@ -1,7 +1,16 @@
 # Routes
 
-## /login
+## Log in page
+Displays a Log-in form
 
-## /signup
+> `GET /login`
 
-## /songs/:id
+> `POST /login`
+
+## Sign up page
+Displays a sign up form
+> `GET /signup`
+
+> `POST /signup`
+
+## 
