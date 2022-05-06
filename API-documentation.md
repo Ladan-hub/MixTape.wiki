@@ -3,4 +3,5 @@ MixTape web uses the following API routes to dynamically update the page to crea
 
 ## Reviews
 A logged-in user may delete one of their own reviews, removing it from the list of visible reviews without causing a refresh/redirect.
+
 `DELETE /api/fauxcomments/:id`
