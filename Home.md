@@ -5,7 +5,7 @@
 1. Image + Login *
 2. Popular lists -> direct to songs' detail page (/songs/:id) *
 3. Latest Release -> direct to songs' detail page (/songs/:id) *
-4. Search Bar
+4. BOUNS: Search Bar
 * Artists -> (/artists/:id)
 * Playlist -> (/playlist/:id)
 
