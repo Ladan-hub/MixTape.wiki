@@ -5,14 +5,7 @@ A logged-in user may delete one of their own reviews, removing it from the list 
 
 `DELETE /api/songs/:id/reviews:id`
 
-## Listened to and Interested In
-A logged-in user can click the "Listened to" and "Interested In" buttons without causing a refresh/redirect.
 
-`POST /api/songs/:id/listened`
-
-`POST /api/songs/:id/interested`
-
-`DELETE /api/songs/:id/listened`
-
-`DELETE /api/songs/:id/interested`
-
+## Delete songs from a playlist
+A logged-in user may delete one of their own songs in playlist, removing it from the list of visible reviews without causing a refresh/redirect.
+ `/playlists /:id`
