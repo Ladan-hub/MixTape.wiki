@@ -10,8 +10,7 @@ Add a demo user buttom
 3. Latest Release -> direct to songs' detail page (/songs/:id)
 4. BOUNS: Search Bar
 * Artists -> (/artists/:id)
-## BOUNS: Artists name /artists/:id
-Display the table with the song's name, rating, and listen count
+
 
 ## Song's Detail Page /songs/:id
 1. Image + information about the song + rating score 
@@ -24,6 +23,7 @@ Display the table with the song's name, rating, and listen count
 Display the table with the song's name, artists name, album name, score, tags 
 
 
-
+## BOUNS: Artists name /artists/:id
+Display the table with the song's name, rating, and listen count
 
 
