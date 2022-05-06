@@ -1,7 +1,9 @@
 # Welcome to the MixTape wiki!
 
+## /
+log in page -> demo user
 
-## MAIN PAGE /
+## MAIN PAGE /home
 1. Image + Login
 2. Popular lists -> direct to songs' detail page (/songs/:id)
 3. Latest Release -> direct to songs' detail page (/songs/:id)
