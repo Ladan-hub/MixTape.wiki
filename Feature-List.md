@@ -5,6 +5,7 @@ MixTape lets you find the songs you want to listen to. You can like, rate, add t
 
 ## 1. New Account Creation, log in, log out.
 * Users can sign up for an account using their Email address, Spotify account, Youtube account, or Apple music account. 
+* Upon submitting the sign up form with invalid data, users will be informed about the validations they failed to pass.
 * Users can log in and log out from their accounts. 
 * Logged out users have access to the main page which displays the sign up form, a display of the most popular songs and the latest releases as well as a search bar for searching songs by song name, artist name, or playlist.
 * Logged in users have access to the main page. They can like, rate, and write reviews for each song. 
