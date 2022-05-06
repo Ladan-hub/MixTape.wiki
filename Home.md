@@ -19,9 +19,9 @@
 ## User Page
 Display the table with the song's name, artists name, album name, score, tags
 
-##Artists name
+## Artists name
 Display the table with the song's name, rating, and listen count
 
-##Playlist 
+## Playlist 
 Display the playlist's name, the song's name, rating, and listen count
 
