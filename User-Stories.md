@@ -39,22 +39,23 @@ As a user, I want to be able to browse the library and view songs as well as add
 > * I’m able to browse and search any songs through a search bar, which will direct me to a specific song’s page. 
 > * On that page, I will be able to access the page view of that song, as detailed below.
 
-Song Page
-As a logged in or logged out or unregistered user, I want to be able to browse the library and view the details page of any song stored on the site.
-When I'm on the /songs/:id page:
-I can view the song’s associated reviews, ratings, player buttons, info, image, listens, and outsourcing links.
-While able to view all these things, I won’t be able to edit or add any info to these fields unless I was logged in. I would only be able to add a song if I were an Artist myself, or edit pre-existing info if I had Admin privileges. .
-Updating Reviews
-As a logged in user, I want to be able to edit my song reviews by clicking an Edit button associated with the review in the /songs/:id/reviews/:reviewsId page.
-I can click "Edit" to make permanent changes to reviews I have posted.
-I can click “Delete” to get rid of the review entirely.
+## Song Page
+As a logged-in or logged-out or unregistered user, I want to be able to browse the library and view the details page of any song stored on the site.
+* When I'm on the /songs/:id page:
+> * I can view the song’s associated reviews, ratings, player buttons, info, image, listens, and outsourcing links.
+> * While able to view all these things, I won’t be able to edit or add any info to these fields unless I was logged in. I would only be able to add a song if I were an Artist myself, or edit pre-existing info if I had Admin privileges. 
 
-Updating Tapes
-As a logged in user, I want to be able to edit my tapes by clicking an Edit or Delete button associated with the tape in the /users/userTapes/:id page.
-I can click "Edit" to add or delete songs from the playlist and “Save” to save my changes.
-I can click “Delete” to remove the Tape from my library.
+## Updating Reviews
+As a logged-in user, I want to be able to edit my song reviews by clicking an Edit button associated with the review on the /songs/:id/reviews/:reviewsId page.
+> * I can click "Edit" to make permanent changes to reviews I have posted.
+> * I can click “Delete” to get rid of the review entirely.
 
-Ratings
-When I’m on the ‘/song/:id/ratings’ page, I can view the average score for that song.
+## Updating Tapes
+As a logged-in user, I want to be able to edit my tapes by clicking an Edit or Delete button associated with the tape in the /users/userTapes/:id page.
+> * I can click "Edit" to add or delete songs from the playlist and “Save” to save my changes.
+> * I can click “Delete” to remove the Tape from my library.
+
+## Ratings
 As a logged in user, there is an input box allowing me to rate the song.
+* When I’m on the ‘/song/:id/ratings’ page, I can view the average score for that song.
 
