@@ -60,8 +60,8 @@
 
 ## Songs
 
-| column name | data type |        details        |
-|-------------|:---------:|:---------------------:|
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
 | listenCount | integer   | not null              |
