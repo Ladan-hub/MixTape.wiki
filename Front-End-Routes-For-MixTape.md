@@ -5,7 +5,7 @@ Displays a Log-in form
 
 > `POST /`
 
-## Sign up page ??? still need sign up page?
+## Sign up page 
 Displays a sign up form
 > `GET /signup`
 
