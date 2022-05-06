@@ -37,7 +37,8 @@
 | ratingId    | integer   | Not Null, foreign key |
 | songId      | Integer   | Not Null, foreign key |
 
-* foreign key
+* `ratingId` references `Ratings` table
+* `songId` references `Songs` table
 
 ## Ratings
 
