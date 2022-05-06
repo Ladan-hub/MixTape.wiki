@@ -8,7 +8,11 @@
 | password    | text      | not null, primary key |
 | isArtist    | boolean   | not null, primary key |
 
-* sfssdf
+* foreignkey
+
+# Tapes
+
+
 
 
 
