@@ -24,6 +24,6 @@ Display the table with the song's name, artists name, album name, score, tags
 ## BOUNS: Artists name /artists/:id
 Display the table with the song's name, rating, and listen count
 
-## BOUNS: Playlist /playlist/:id
+## Playlist /playlist/:id
 Display the playlist's name, the song's name, rating, and listen count
 
