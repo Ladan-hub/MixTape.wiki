@@ -2,7 +2,7 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
+| id          | integer   | Not Null, primary key |
 | ratingId    | integer   | Not Null, foreign key |
 | songId      | Integer   | Not Null, foreign key |
 
