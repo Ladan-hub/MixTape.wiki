@@ -17,5 +17,11 @@
 4. Display all reviews
 
 ## User Page
-Display the table with the song's name, artists name, artists
+Display the table with the song's name, artists name, album name, score, tags
+
+##Artists name
+Display the table with the song's name, rating, and listen count
+
+##Playlist 
+Display the playlist's name, the song's name, rating, and listen count
 
