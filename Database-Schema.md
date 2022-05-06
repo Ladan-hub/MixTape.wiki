@@ -18,10 +18,10 @@
 | songId      | integer   | Not Null, foreign key |
 | tapeId      | Integer   | Not Null, foreign key |
 
-* foreign key
-* foreign key
+* `songId` references `Songs` table
+* `tapeId` references `Tapes` table
 
-# Tapes
+## Tapes
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
