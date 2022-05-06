@@ -3,7 +3,7 @@ MixTape web uses the following API routes to dynamically update the page to crea
 ## Reviews
 A logged-in user may delete one of their own reviews, removing it from the list of visible reviews without causing a refresh/redirect.
 
-`DELETE /api/songs/reviews:id`
+`DELETE /api/songs/:id/reviews:id`
 
 ## Listened to and Interested In
 A logged-in user can click the "Listened to" and "Interested In" buttons without causing a refresh/redirect.
@@ -15,3 +15,4 @@ A logged-in user can click the "Listened to" and "Interested In" buttons without
 `DELETE /api/songs/:id/listened`
 
 `DELETE /api/songs/:id/interested`
+
