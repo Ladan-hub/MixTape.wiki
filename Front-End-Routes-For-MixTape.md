@@ -1,13 +1,11 @@
-# Routes
-
 ## Log in page
 Displays a Log-in form
 
-> `GET /login`
+> `GET /`
 
-> `POST /login`
+> `POST /`
 
-## Sign up page
+## Sign up page ??? still need sign up page?
 Displays a sign up form
 > `GET /signup`
 
@@ -15,5 +13,9 @@ Displays a sign up form
 
 ## Home page
 Displays MixTape home page
-> `GET /`
+> `GET /home`
+
+## Song page
+Displays Song's detail page
+> `GET /songs/:id`
 
