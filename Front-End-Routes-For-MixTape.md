@@ -22,3 +22,4 @@ Displays Song's detail page
 ## Playlist page
 Display all our playlists (default display "listened" and "interested")
 > `users/:id/playlists /:id`
+
