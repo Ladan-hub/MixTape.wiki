@@ -19,3 +19,6 @@ Displays MixTape home page
 Displays Song's detail page
 > `GET /songs/:id`
 
+## Playlist page
+Display all our playlists (default display "listened" and "interested")
+> `users/:id/playlists /:id`
