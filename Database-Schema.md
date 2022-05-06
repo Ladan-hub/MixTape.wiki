@@ -10,14 +10,16 @@
 
 * foreignkey
 
-# Tapes
 
+## Playlists
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| TapeSongs   | integer   | Not Null, primary key |
+| songId      | integer   | Not Null, foreign key |
+| tapeId      | Integer   | Not Null, foreign key |
 
-
-
-
-
-
+* foreign key
+* foreign key
 
 ## RatingSongs
 
