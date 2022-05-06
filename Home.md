@@ -15,7 +15,7 @@ Add a demo user buttom
 ## Song's Detail Page /songs/:id
 1. Image + information about the song + rating score 
 2. "listened" "interest" button + rating stars (/users/:id) -> API dynamic (router: /playlists /:id)
-3. URL
+3. Spotify URL/ YouTube URL / Apple Music URL
 4. Write your review -> for personal review, we can do button with "edit" and "delete" functions. 
 5. Display all reviews (pagination)
 
