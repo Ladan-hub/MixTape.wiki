@@ -8,7 +8,7 @@
 | password    | text      | not null, primary key |
 | isArtist    | boolean   | not null, primary key |
 
-* foreignkey
+* foreign key
 
 
 ## Playlists
@@ -21,6 +21,14 @@
 * foreign key
 * foreign key
 
+# Tapes
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| tapeName    | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
+
 ## RatingSongs
 
 | column name | data type | details               |
@@ -29,7 +37,7 @@
 | ratingId    | integer   | Not Null, foreign key |
 | songId      | Integer   | Not Null, foreign key |
 
-* foreignkey
+* foreign key
 
 [MixTape DB Schema](https://drawsql.app/a-a2-22-mixtape-/diagrams/mixtape-feature-list)
 
