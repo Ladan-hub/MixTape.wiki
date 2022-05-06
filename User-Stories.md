@@ -1,6 +1,17 @@
-As a user, I want to find new artists/music to broaden my music choices.
-Accepted Criteria: - A review of the song or album 
-     - Tags indicating artists, genre, bpm, popular playlists
-     - An "add to library" button
-     - An "interested" button
-     - A "play sample" button
+## Signing Up
+As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+> When I'm on the /signup page:
+> > I would like to be able to enter my email, username, and password on a clearly laid out form, or be given the choice to login through a third party such as Spotify, Youtube, or Apple Music.
+> > I would like the website to log me in upon successful completion of the sign-up form.
+> When I enter invalid data on the sign-up form:
+> > I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+> > So that I can try again without needing to refill the forms I entered valid data into.
+
+## Logging in
+As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+> When I'm on the /login page:
+> > I would like to be able to enter my email and password on a clearly laid out form.
+> > I would like the website to log me in upon successful completion of the form.
+> When I enter invalid data on the log-up form:
+> > I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+> > > So that I can try again without needing to refill the forms I entered valid data into.
