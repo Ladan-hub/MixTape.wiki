@@ -74,4 +74,7 @@
 | amazonURL   | string    | not null              |
 | spotifyURL  | string    | not null              |
 
+
+
+
 [MixTape DB Schema](https://drawsql.app/a-a2-22-mixtape-/diagrams/mixtape-feature-list)
