@@ -30,7 +30,7 @@
 | tapeName    | integer   | not null, primary key |
 | userId      | integer   | not null, foreign key |
 
-* 'userId' references 'users' table
+* `userId` references `Users` table
 
 ## RatingSongs
 
