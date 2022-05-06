@@ -14,6 +14,6 @@ A logged-in user may add or delete one of their own songs in a playlist, removin
 
 > `POST /playlists /:id`
 
-> `Delete /playlists /:id`
+> `DELETE /playlists /:id`
 
 Question: Our complete route would be /users/:id/playlist/:id. If I want to delete a song from our playlist, how can we do that?
