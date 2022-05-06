@@ -3,12 +3,13 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| username    | text      | not null, primary key |
-| email       | text      | not null, primary key |
-| password    | text      | not null, primary key |
-| isArtist    | boolean   | not null, primary key |
+| username    | text      | not null              |
+| email       | text      | not null, unique      |
+| password    | text      | not null              |
+| isArtist    | boolean   | not null              |
 
-* foreign key
+
+
 
 
 ## Playlists
@@ -28,6 +29,8 @@
 | id          | integer   | not null, primary key |
 | tapeName    | integer   | not null, primary key |
 | userId      | integer   | not null, foreign key |
+
+* 'userId' references 'users' table
 
 ## RatingSongs
 
