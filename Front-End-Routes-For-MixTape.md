@@ -13,4 +13,7 @@ Displays a sign up form
 
 > `POST /signup`
 
-## 
+## Home page
+Displays MixTape home page
+> `GET /`
+
