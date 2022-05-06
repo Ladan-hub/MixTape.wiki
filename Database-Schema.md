@@ -15,9 +15,9 @@
 ## Playlists
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| TapeSongs   | integer   | Not Null, primary key |
-| songId      | integer   | Not Null, foreign key |
-| tapeId      | Integer   | Not Null, foreign key |
+| TapeSongs   | integer   | not null, primary key |
+| songId      | integer   | not null, foreign key |
+| tapeId      | Integer   | not null, foreign key |
 
 * `songId` references `Songs` table
 * `tapeId` references `Tapes` table
@@ -36,9 +36,9 @@
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | Not Null, primary key |
-| ratingId    | integer   | Not Null, foreign key |
-| songId      | Integer   | Not Null, foreign key |
+| id          | integer   | not null, primary key |
+| ratingId    | integer   | not null, foreign key |
+| songId      | Integer   | not null, foreign key |
 
 * `ratingId` references `Ratings` table
 * `songId` references `Songs` table
@@ -58,5 +58,20 @@
 * `songId` references `Songs` table
 * `userId` references `Users` table
 
-[MixTape DB Schema](https://drawsql.app/a-a2-22-mixtape-/diagrams/mixtape-feature-list)
+## Songs
 
+| column name | data type |        details        |
+|:-----------:|:---------:|:---------------------:|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| listenCount | integer   | not null              |
+| releaseDate | datetime  | not null              |
+| artistName  | string    | not null              |
+| album       | string    |                       |
+| lyrics      | string    |                       |
+| songImg     | string    |                       |
+| youtubeURL  | string    | not null              |
+| amazonURL   | string    | not null              |
+| spotifyURL  | string    | not null              |
+
+[MixTape DB Schema](https://drawsql.app/a-a2-22-mixtape-/diagrams/mixtape-feature-list)
