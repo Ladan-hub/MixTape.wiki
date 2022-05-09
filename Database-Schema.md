@@ -6,9 +6,6 @@
 | username    | text      | not null              |
 | email       | text      | not null, unique      |
 | password    | text      | not null              |
-| isArtist    | boolean   | not null              |
-
-
 
 
 
