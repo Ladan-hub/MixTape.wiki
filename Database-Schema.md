@@ -64,11 +64,9 @@
 | releaseDate | datetime  | not null              |
 | artistName  | string    | not null              |
 | album       | string    |                       |
-| lyrics      | string    |                       |
 | songImg     | string    |                       |
 | youtubeURL  | string    | not null              |
-| amazonURL   | string    | not null              |
-| spotifyURL  | string    | not null              |
+
 
 
 
