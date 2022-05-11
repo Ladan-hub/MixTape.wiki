@@ -46,7 +46,6 @@
 |--------------|-----------|-----------------------|
 | id           | integer   | not null, primary key |
 | ratings      | integer   | not null              |
-| songId       | integer   | not null, foreign key |
 | content      | text      | not null              |
 | userId       | integer   | not null, foreign key |
 | date_created | date      | not null              |
