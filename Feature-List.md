@@ -15,24 +15,17 @@ MixTape lets you find and mark the songs you want to listen to. You can mark you
 * Users can click the song picture or the song name and be directed to the song detail page.
 
 ## 3. Song's detail page
-* The detail page will have each song's associated reviews, a display of links to the song's player (SpotifyURL, YouTube URL, Apple Music URL), song's information (artist name, album name, released date), song's image, the number of times the song has been played, outsourcing links, rating stars, rating score, and listened to/interested in buttons. 
+* The detail page will have each song's associated reviews, a display of links to the song's player (YouTube URL), song's information (artist name, album name, released date), song's image, and add to playlist buttons. 
 
 ## 4. Listened, interested, "My playlist" drop-down
 * On the song page, logged-in users can click on the drop-down to classify the playlists.
 * Listened/interested will be the default playlists.
-* "My playlist" will have different personal options.
 
-## 5. Reviews and ratings 
-* Users can see the average rating score for each song.
-* Logged in users can rate the song from 1 to 5 stars. 
-* Logged in users can write their reviews and post them on the song's detail page.
-* logged in users can edit and delete their reviews. 
+## 5. Tapes
+* Logged in user can create a tape, view a list of tapes and all songs in a single tape, and update a tape.
 
 ## 6. Playlists
-* Logged in user can see all songs with "listened" and "interest" tags.
-* Logged in user can create their own playlists.
-* Logged in user can delete songs from a playlist.
-
+* Logged in user can add a song to playlists.
 
 ## 7. Search bar (Bouns)
 * Users can search by song name, artist name, or playlist. 
@@ -40,6 +33,5 @@ MixTape lets you find and mark the songs you want to listen to. You can mark you
 * Searching by artist name will direct users to the artist page. 
 * Searching by playlist will direct the users to a new page including a list of songs related to the playlist topic. 
 
-## 8. Tags (Bonus) 
-* Logged in users can add tags to the music they are interested in (e.g. study, jogging, hiking, sleeping). 
+
 
