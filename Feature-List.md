@@ -18,7 +18,7 @@ MixTape lets you find and mark the songs you want to listen to. You can mark you
 * The detail page will have each song's associated reviews, a display of links to the song's player (YouTube URL), song's information (artist name, album name, released date), song's image, and add to playlist buttons. 
 
 ## 4. Listened, interested, "My playlist" drop-down
-* On the song page, logged-in users can click on the drop-down to classify the playlists.
+* On the song page, logged-in users can click on the drop-down to add to the playlists.
 * Listened/interested will be the default playlists.
 
 ## 5. Tapes
