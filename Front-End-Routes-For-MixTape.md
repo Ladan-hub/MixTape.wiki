@@ -1,15 +1,17 @@
 ## Log in page
-Displays a Log-in form
+Displays a Log-in form, and logout.
 
 > `GET /`
 
 > `POST /`
 
+> `POST /logout`
+
 ## Sign up page 
 Displays a sign up form
-> `GET /signup`
+> `GET /register`
 
-> `POST /signup`
+> `POST /register`
 
 ## Home page
 Displays MixTape home page
