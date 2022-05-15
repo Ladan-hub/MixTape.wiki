@@ -12,7 +12,7 @@
 ## Playlists
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| TapeSongs   | integer   | not null, primary key |
+| Id          | integer   | not null, primary key |
 | songId      | integer   | not null, foreign key |
 | tapeId      | Integer   | not null, foreign key |
 
@@ -48,8 +48,6 @@
 | ratings      | integer   | not null              |
 | content      | text      | not null              |
 | userId       | integer   | not null, foreign key |
-| date_created | date      | not null              |
-| date_edited  | date      | not null              |
 
 * `songId` references `Songs` table
 * `userId` references `Users` table
@@ -63,7 +61,7 @@
 | listenCount | integer   | not null              |
 | releaseDate | datetime  | not null              |
 | artistName  | string    | not null              |
-| album       | string    |                       |
+| albumName   | string    |                       |
 | songImg     | string    |                       |
 | youtubeURL  | string    | not null              |
 
