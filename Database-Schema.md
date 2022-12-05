@@ -67,6 +67,7 @@
 
 
 
+<img width="1017" alt="Screen Shot 2022-12-05 at 12 20 49 PM" src="https://user-images.githubusercontent.com/77522504/205735323-5eabc928-60e6-4795-82f0-04ba5abefce4.png">
 
 
-[MixTape DB Schema](https://drawsql.app/a-a2-22-mixtape-/diagrams/mixtape-feature-list)
+
